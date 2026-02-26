@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TWINS TOWING LLC | Servicio de Grúa 24/7 en Eagan, Minnesota</title>
+  <link rel="icon" type="image/x-icon" href="logo.ico">
+  <meta name="description" content="Bienvenidos a TWINS TOWING LLC. Ofrecemos servicio de grúa, remolque y asistencia en carretera disponible las 24 horas en Eagan, Minnesota.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/TextPlugin.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/MorphSVGPlugin.min.js"></script>
+  
+</head>
+<body>
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+      <div class="preloader-inner">
+          <div class="loader-container">
+              <div class="loader"></div>
+              <div class="loader-text">
+                  <span class="loader-letter">T</span>
+                  <span class="loader-letter">W</span>
+                  <span class="loader-letter">I</span>
+                  <span class="loader-letter">N</span>
+                  <span class="loader-letter">S</span>
+              </div>
+          </div>
+          <p class="preloader-subtitle">TOWING LLC</p>
+      </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+      <div class="mobile-menu-header">
+          <img src="/logo.png" alt="TWINS TOWING LLC" class="mobile-logo">
+          <button class="mobile-menu-close" id="mobileMenuClose">
+              <i class="fas fa-times"></i>
+          </button>
+      </div>
+      <nav class="mobile-nav">
+          <ul>
+              <li><a href="#inicio">Inicio</a></li>
+              <li><a href="#empresa">Empresa</a></li>
+              <li class="has-submenu">
+                  <a href="#servicios">Servicios <i class="fas fa-chevron-down"></i></a>
+                  <ul class="submenu">
+                      <li><a href="servicio_grua.html">Servicio de Grúa</a></li>
+                        <li><a href="remolque.html">Remolque de Autos</a></li>
+                        <li><a href="servicio_carretera.html">Servicio de Carretera</a></li>
+                        <li><a href="cambios_neumatico.html">Cambio de Neumáticos</a></li>
+                        <li><a href="servicio_bateria.html">Servicios de Baterías</a></li>
+                        <li><a href="autos_chatarra.html">Autos Chatarras</a></li>
+                        <li><a href="dinero_chatarra.html">Dinero por Autos Chatarras</a></li>
+                  </ul>
+              </li>
+              <li><a href="galeria.html">Galería</a></li>
+              <li><a href="#contacto">Contacto</a></li>
+          </ul>
+      </nav>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+      <div class="header-top">
+          <div class="container">
+              <div class="header-top-content">
+                  <div class="contact-info">
+                      <span class="contact-item-header">
+                          <i class="fas fa-map-marker-alt"></i> 
+                          Eagan, Minnesota
+                      </span>
+                      <span class="contact-item-header">
+                          <i class="fas fa-envelope"></i> 
+                          Twinstowing2023@gmail.com
+                      </span>
+                      <span class="contact-item-header">
+                          <i class="fas fa-phone"></i> 
+                          +1 952-256-4052
+                      </span>
+                  </div>
+                  <div class="social-links">
+                      <a href="https://www.facebook.com/profile.php?id=61555395073129" target="_blank" class="social-link">
+                          <i class="fab fa-facebook-f"></i>
+                      </a>
+                      <a href="https://www.instagram.com/twins_towing_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="social-link">
+                          <i class="fab fa-instagram"></i>
+                      </a>
+                      <a href="https://www.tiktok.com/@twinstowing?_t=ZM-8y8sfrfNwvA&_r=1" target="_blank" class="social-link">
+                          <i class="fab fa-tiktok"></i>
+                      </a>
+                  </div>
+              </div>
+          </div>
+      </div>
+      
+      <div class="header-main">
+          <div class="container">
+              <div class="header-content">
+                  <div class="logo">
+                      <img src="/logo.png" alt="TWINS TOWING LLC" class="desktop-logo">
+                  </div>
+                  
+                  <nav class="main-nav">
+                      <ul>
+                          <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                          <li><a href="#empresa" class="nav-link">Empresa</a></li>
+                          <li class="has-submenu">
+                              <a href="#servicios" class="nav-link">
+                                  Servicios <i class="fas fa-chevron-down"></i>
+                              </a>
+                              <ul class="submenu">
+                                  <li><a href="servicio_grua.html">Servicio de Grúa</a></li>
+                        <li><a href="remolque.html">Remolque de Autos</a></li>
+                        <li><a href="servicio_carretera.html">Servicio de Carretera</a></li>
+                        <li><a href="cambios_neumatico.html">Cambio de Neumáticos</a></li>
+                        <li><a href="servicio_bateria.html">Servicios de Baterías</a></li>
+                        <li><a href="autos_chatarra.html">Autos Chatarras</a></li>
+                        <li><a href="dinero_chatarra.html">Dinero por Autos Chatarras</a></li>
+                              </ul>
+                          </li>
+                          <li><a href="galeria.html" class="nav-link">Galería</a></li>
+                          <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                      </ul>
+                  </nav>
+                  
+                  <div class="header-actions">
+                      <a href="tel:+19522564052" class="btn btn-accent">
+                          <span>Estimados Gratis</span>
+                          <i class="fas fa-arrow-right"></i>
+                      </a>
+                      <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                          <span></span>
+                          <span></span>
+                          <span></span>
+                      </button>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </header>
+
+  <!-- Hero Section - Carousel -->
+  <section class="hero-carousel" id="inicio">
+      <div class="carousel-slides" id="carouselSlides">
+          <div class="carousel-slide active">
+              <img src="hero1.jpeg" alt="TWINS TOWING LLC - Slide 1" class="carousel-image">
+              <div class="hero-gradient"></div>
+              <div class="hero-content-wrapper">
+                  <div class="container">
+                      <div class="hero-content">
+                          <div class="hero-badge">
+                              <i class="fas fa-map-marker-alt"></i>
+                              <span>En Eagan, Minnesota</span>
+                          </div>
+                          <h1 class="hero-title">
+                              <span class="title-line">TWINS</span>
+                              <span class="title-line highlight">TOWING</span>
+                              <span class="title-line">LLC</span>
+                          </h1>
+                          <p class="hero-text">
+                              Nos enorgullece ofrecer servicios <strong>rápidos, confiables y profesionales</strong>. 
+                              Sabemos lo estresante que puede ser quedarse varado en la carretera
+                          </p>
+                          <div class="hero-actions">
+                              <a href="#empresa" class="btn btn-primary hero-btn">
+                                  <span>Conocer Más</span>
+                                  <i class="fas fa-arrow-right"></i>
+                              </a>
+                              <div class="hero-contact">
+                                  <a href="tel:+19522564052" class="contact-btn pulse">
+                                      <i class="fas fa-phone"></i>
+                                  </a>
+                                  <div class="contact-info-hero">
+                                      <span class="contact-label">¡Llámanos ahora!</span>
+                                      <span class="contact-number">+1 952-256-4052</span>
+                                  </div>
+                              </div>
+                          </div>
+                          <div class="hero-stats">
+                              <div class="stat-item-hero">
+                                  <span class="stat-number-hero counter-hero" data-target="10">10</span>
+                                  <span class="stat-plus">+</span>
+                                  <span class="stat-label-hero">Años</span>
+                              </div>
+                              <div class="stat-item-hero">
+                                  <span class="stat-number-hero">24/7</span>
+                                  <span class="stat-label-hero">Disponible</span>
+                              </div>
+                              <div class="stat-item-hero">
+                                  <span class="stat-number-hero counter-hero" data-target="100">100</span>
+                                  <span class="stat-percent">%</span>
+                                  <span class="stat-label-hero">Confiable</span>
+                              </div>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+          </div>
+          <div class="carousel-slide">
+              <img src="hero2.jpeg" alt="TWINS TOWING LLC - Slide 2" class="carousel-image">
+              <div class="hero-gradient"></div>
+              <div class="hero-content-wrapper">
+                  <div class="container">
+                      <div class="hero-content">
+                          <div class="hero-badge">
+                              <i class="fas fa-map-marker-alt"></i>
+                              <span>Servicio Rápido y Seguro</span>
+                          </div>
+                          <h1 class="hero-title">
+                              <span class="title-line">Asistencia</span>
+                              <span class="title-line highlight">Vial</span>
+                              <span class="title-line">24/7</span>
+                          </h1>
+                          <p class="hero-text">
+                              Estamos listos para ayudarte en cualquier momento, con la rapidez y seguridad que necesitas.
+                          </p>
+                          <div class="hero-actions">
+                              <a href="#servicios" class="btn btn-primary hero-btn">
+                                  <span>Nuestros Servicios</span>
+                                  <i class="fas fa-arrow-right"></i>
+                              </a>
+                              <div class="hero-contact">
+                                  <a href="tel:+19522564052" class="contact-btn pulse">
+                                      <i class="fas fa-phone"></i>
+                                  </a>
+                                  <div class="contact-info-hero">
+                                      <span class="contact-label">¡Llámanos ahora!</span>
+                                      <span class="contact-number">+1 952-256-4052</span>
+                                  </div>
+                              </div>
+                          </div>
+                          <div class="hero-stats">
+                              <div class="stat-item-hero">
+                                  <span class="stat-number-hero counter-hero" data-target="500">500</span>
+                                  <span class="stat-plus">+</span>
+                                  <span class="stat-label-hero">Clientes Felices</span>
+                              </div>
+                              <div class="stat-item-hero">
+                                  <span class="stat-number-hero">Profesional</span>
+                                  <span class="stat-label-hero">Equipo</span>
+                              </div>
+                              <div class="stat-item-hero">
+                                  <span class="stat-number-hero counter-hero" data-target="100">100</span>
+                                  <span class="stat-percent">%</span>
+                                  <span class="stat-label-hero">Satisfacción</span>
+                              </div>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+          </div>
+          <div class="carousel-slide">
+              <img src="hero3.jpeg" alt="TWINS TOWING LLC - Slide 3" class="carousel-image">
+              <div class="hero-gradient"></div>
+              <div class="hero-content-wrapper">
+                  <div class="container">
+                      <div class="hero-content">
+                          <div class="hero-badge">
+                              <i class="fas fa-dollar-sign"></i>
+                              <span>Dinero por tu Auto Chatarra</span>
+                          </div>
+                          <h1 class="hero-title">
+                              <span class="title-line">Vendemos</span>
+                              <span class="title-line highlight">Tu Auto</span>
+                              <span class="title-line">Viejo</span>
+                          </h1>
+                          <p class="hero-text">
+                              Obtén el mejor precio por tu vehículo viejo o dañado, de forma rápida y sin complicaciones.
+                          </p>
+                          <div class="hero-actions">
+                              <a href="autos_chatarra.html" class="btn btn-primary hero-btn">
+                                  <span>Más Información</span>
+                                  <i class="fas fa-arrow-right"></i>
+                              </a>
+                              <div class="hero-contact">
+                                  <a href="tel:+19522564052" class="contact-btn pulse">
+                                      <i class="fas fa-phone"></i>
+                                  </a>
+                                  <div class="contact-info-hero">
+                                      <span class="contact-label">¡Llámanos ahora!</span>
+                                      <span class="contact-number">+1 952-256-4052</span>
+                                  </div>
+                              </div>
+                          </div>
+                          <div class="hero-stats">
+                              <div class="stat-item-hero">
+                                  <span class="stat-number-hero counter-hero" data-target="1000">1000</span>
+                                  <span class="stat-plus">+</span>
+                                  <span class="stat-label-hero">Autos Remolcados</span>
+                              </div>
+                              <div class="stat-item-hero">
+                                  <span class="stat-number-hero">Efectivo</span>
+                                  <span class="stat-label-hero">Pago Inmediato</span>
+                              </div>
+                              <div class="stat-item-hero">
+                                  <span class="stat-number-hero">Sin</span>
+                                  <span class="stat-label-hero">Complicaciones</span>
+                              </div>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+          </div>
+      </div>
+      <button class="carousel-control prev" aria-label="Previous slide" id="carouselPrev">
+          <i class="fas fa-chevron-left"></i>
+      </button>
+      <button class="carousel-control next" aria-label="Next slide" id="carouselNext">
+          <i class="fas fa-chevron-right"></i>
+      </button>
+      <div class="carousel-indicators" id="carouselIndicators">
+          <span class="indicator active" data-slide="0"></span>
+          <span class="indicator" data-slide="1"></span>
+          <span class="indicator" data-slide="2"></span>
+      </div>
+  </section>
+
+  <!-- Marquee Section -->
+  <section class="marquee-section">
+      <div class="marquee-container">
+          <div class="marquee-content">
+              <span class="marquee-text">¿Necesitas remolque o asistencia en carretera?</span>
+              <span class="marquee-separator">•</span>
+              <span class="marquee-text">¡Contáctanos ahora y recibe atención rápida y profesional!</span>
+              <span class="marquee-separator">•</span>
+              <span class="marquee-text">Servicio 24/7 disponible</span>
+              <span class="marquee-separator">•</span>
+          </div>
+      </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about section-padding" id="empresa">
+      <div class="container">
+          <div class="about-content">
+              <div class="about-images">
+                  <div class="about-img-main">
+                      <img src="/1.jpg" alt="TWINS TOWING LLC" class="reveal-img">
+                      <div class="img-overlay">
+                      </div>
+                  </div>
+                  <div class="about-img-secondary">
+                      <img src="/2.jpg" alt="Servicio de Grúa" class="reveal-img">
+                  </div>
+                  <div class="experience-badge floating">
+                      <div class="experience-number counter" data-target="10">10</div>
+                      <div class="experience-plus">+</div>
+                      <p>Años de experiencia</p>
+                  </div>
+                  <div class="decorative-elements">
+                      <div class="dot-pattern"></div>
+                      <div class="geometric-shape"></div>
+                      <div class="morph-svg-container">
+                          <svg viewBox="0 0 200 200" class="morph-svg">
+                              <path id="morphShape1" d="M100,0 C150,0 200,50 200,100 C200,150 150,200 100,200 C50,200 0,150 0,100 C0,50 50,0 100,0 Z" />
+                              <path id="morphShape2" d="M100,20 C180,20 180,100 100,180 C20,100 20,20 100,20 Z" style="display:none;" />
+                          </svg>
+                      </div>
+                  </div>
+              </div>
+              
+              <div class="about-text">
+                  <div class="section-header">
+                      <span class="section-subtitle fade-in">En Eagan, Minnesota</span>
+                      <h2 class="section-title">
+                          <span>TWINS TOWING</span>
+                          <span class="highlight">LLC</span>
+                      </h2>
+                  </div>
+                  
+                  <div class="about-description fade-in">
+                      <p class="quote">
+                          <i class="fas fa-quote-left quote-icon"></i>
+                          Cada servicio que ofrezco está respaldado por la experiencia y el conocimiento 
+                          necesarios para garantizar que tu vehículo esté en buenas manos.
+                      </p>
+                  </div>
+                  
+                  <div class="about-text-content fade-in">
+                      <p>Nos comprometemos a brindar un servicio <strong>rápido, eficiente y honesto</strong>. 
+                      Con 15 años de experiencia, trabajamos incansablemente para garantizar que cada cliente 
+                      reciba el mejor trato posible, independientemente de la hora o las circunstancias.</p>
+                      
+                      <p>Cada vehículo es tratado como si fuera nuestro, y cada cliente como parte de nuestra familia.</p>
+                  </div>
+                  
+                  <div class="about-features fade-in">
+                      <div class="feature-item">
+                          <i class="fas fa-shield-alt"></i>
+                          <span>Servicio Confiable</span>
+                      </div>
+                      <div class="feature-item">
+                          <i class="fas fa-clock"></i>
+                          <span>Disponible 24/7</span>
+                      </div>
+                      <div class="feature-item">
+                          <i class="fas fa-award"></i>
+                          <span>15+ Años Experiencia</span>
+                      </div>
+                  </div>
+                  
+                  <div class="about-actions fade-in">
+                      <a href="galeria.html" class="btn btn-primary">
+                          <span>Ver Galería</span>
+                          <i class="fas fa-arrow-right"></i>
+                      </a>
+                      <a href="tel:+19522564052" class="btn btn-outline">
+                          <i class="fas fa-phone"></i>
+                          <span>Llamar Ahora</span>
+                      </a>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="stats section-padding">
+      <div class="stats-background">
+          <div class="stats-overlay"></div>
+      </div>
+      <div class="container">
+          <div class="stats-grid">
+              <div class="stat-item modern-stat">
+                  <div class="stat-icon">
+                      <i class="fas fa-handshake"></i>
+                  </div>
+                  <div class="stat-content">
+                      <span class="stat-number counter" data-target="100">100</span>
+                      <span class="stat-symbol">%</span>
+                  </div>
+                  <div class="stat-label">Responsabilidad</div>
+              </div>
+              <div class="stat-item modern-stat">
+                  <div class="stat-icon">
+                      <i class="fas fa-shield-alt"></i>
+                  </div>
+                  <div class="stat-content">
+                      <span class="stat-number counter" data-target="100">100</span>
+                      <span class="stat-symbol">%</span>
+                  </div>
+                  <div class="stat-label">Seguridad</div>
+              </div>
+              <div class="stat-item modern-stat">
+                  <div class="stat-icon">
+                      <i class="fas fa-clock"></i>
+                  </div>
+                  <div class="stat-content">
+                      <span class="stat-number counter" data-target="100">100</span>
+                      <span class="stat-symbol">%</span>
+                  </div>
+                  <div class="stat-label">Puntualidad</div>
+              </div>
+              <div class="stat-item modern-stat">
+                  <div class="stat-icon">
+                      <i class="fas fa-star"></i>
+                  </div>
+                  <div class="stat-content">
+                      <span class="stat-number counter" data-target="100">100</span>
+                      <span class="stat-symbol">%</span>
+                  </div>
+                  <div class="stat-label">Calidad y Rapidez</div>
+              </div>
+          </div>
+      </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services section-padding" id="servicios">
+      <div class="container">
+          <div class="section-header text-center">
+              <span class="section-subtitle fade-in">PayPal, Zelle, Cash App, Tarjeta de crédito o débito, Efectivo</span>
+              <h2 class="section-title">
+                  <span>Siempre estamos</span>
+                  <span class="highlight">disponibles</span>
+                  <span>¡no importa la hora o el lugar!</span>
+              </h2>
+          </div>
+          
+          <div class="services-grid">
+              <div class="service-card modern-card">
+                  <div class="service-image">
+                      <img src="/3.jpg" alt="Compromiso">
+                      <div class="service-overlay">
+                          <div class="service-icon">
+                              <i class="fas fa-handshake"></i>
+                          </div>
+                      </div>
+                  </div>
+                  <div class="service-content">
+                      <h3 class="service-title">Compromiso</h3>
+                      <p class="service-description">
+                          Nos comprometemos a brindar un servicio rápido, eficiente y honesto. 
+                          Con 15 años de experiencia, trabajamos incansablemente para garantizar 
+                          que cada cliente reciba el mejor trato posible.
+                      </p>
+                      <div class="service-link">
+                          <span>Conocer más</span>
+                          <i class="fas fa-arrow-right"></i>
+                      </div>
+                  </div>
+              </div>
+              
+              <div class="service-card modern-card">
+                  <div class="service-image">
+                      <img src="/4.jpg" alt="Visión">
+                      <div class="service-overlay">
+                          <div class="service-icon">
+                              <i class="fas fa-eye"></i>
+                          </div>
+                      </div>
+                  </div>
+                  <div class="service-content">
+                      <h3 class="service-title">Visión</h3>
+                      <p class="service-description">
+                          Nuestra visión es convertirnos en la empresa líder en servicios de grúa 
+                          y asistencia vial en Minnesota, conocida por nuestra confiabilidad, 
+                          profesionalismo y capacidad de respuesta.
+                      </p>
+                      <div class="service-link">
+                          <span>Conocer más</span>
+                          <i class="fas fa-arrow-right"></i>
+                      </div>
+                  </div>
+              </div>
+              
+              <div class="service-card modern-card">
+                  <div class="service-image">
+                      <img src="/5.jpg" alt="Misión">
+                      <div class="service-overlay">
+                          <div class="service-icon">
+                              <i class="fas fa-target"></i>
+                          </div>
+                      </div>
+                  </div>
+                  <div class="service-content">
+                      <h3 class="service-title">Misión</h3>
+                      <p class="service-description">
+                          En TWINS TOWING LLC, nuestra misión es proporcionar soluciones de 
+                          remolque y asistencia en carretera con un enfoque en la seguridad, 
+                          rapidez y satisfacción del cliente.
+                      </p>
+                      <div class="service-link">
+                          <span>Conocer más</span>
+                          <i class="fas fa-arrow-right"></i>
+                      </div>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta section-padding">
+      <div class="cta-background">
+          <div class="cta-overlay"></div>
+          <div class="cta-particles"></div>
+      </div>
+      <div class="container">
+          <div class="cta-content">
+              <div class="cta-contact">
+                  <a href="tel:+19522564052" class="cta-phone pulse">
+                      <i class="fas fa-phone"></i>
+                  </a>
+                  <div class="cta-info">
+                      <span class="cta-label">¡LLAMANOS!</span>
+                      <a href="tel:+19522564052" class="cta-number">+1 952-256-4052</a>
+                  </div>
+              </div>
+              <div class="cta-text">
+                  <h2 class="cta-title">
+                      ¡Reserva Tu Servicio de Grúa <span class="highlight">Fácilmente</span>!
+                  </h2>
+                  <p class="cta-subtitle">No esperes más, estamos listos para ayudarte.</p>
+              </div>
+          </div>
+      </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials section-padding">
+      <div class="container">
+          <div class="section-header text-center">
+              <span class="section-subtitle fade-in">Testimonios</span>
+              <h2 class="section-title">
+                  <span>Opiniones de los</span>
+                  <span class="highlight">clientes</span>
+              </h2>
+              <p class="section-description">
+                  Recibimos tu llamada o mensaje las 24 horas del día. Nuestro equipo responderá 
+                  de manera inmediata, listo para brindarte la mejor solución.
+              </p>
+          </div>
+          
+          <div class="testimonials-grid">
+              <div class="testimonial-card modern-testimonial">
+                  <div class="testimonial-header">
+                      <div class="testimonial-rating">
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                      </div>
+                      <div class="quote-mark">
+                          <i class="fas fa-quote-right"></i>
+                      </div>
+                  </div>
+                  <p class="testimonial-text">
+                      "El servicio de TWINS TOWING LLC fue excelente. Llegaron rápidamente 
+                      cuando mi auto se descompuso en la carretera. Los recomiendo 100%."
+                  </p>
+                  <div class="testimonial-author">
+                      <img src="/logo.png" alt="TWINS TOWING LLC" class="author-avatar">
+                      <div class="author-info">
+                          <h4 class="author-name">Carlos M.</h4>
+                          <span class="author-role">Cliente Satisfecho</span>
+                      </div>
+                  </div>
+              </div>
+              
+              <div class="testimonial-card modern-testimonial">
+                  <div class="testimonial-header">
+                      <div class="testimonial-rating">
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                      </div>
+                      <div class="quote-mark">
+                          <i class="fas fa-quote-right"></i>
+                      </div>
+                  </div>
+                  <p class="testimonial-text">
+                      "Gracias a TWINS TOWING LLC, me deshice de un auto chatarra y recibí 
+                      dinero en efectivo el mismo día. ¡Súper fácil! "
+                  </p>
+                  <div class="testimonial-author">
+                      <img src="/logo.png" alt="TWINS TOWING LLC" class="author-avatar">
+                      <div class="author-info">
+                          <h4 class="author-name">Lorena G.</h4>
+                          <span class="author-role">Cliente Satisfecha</span>
+                      </div>
+                  </div>
+              </div>
+              
+              <div class="testimonial-card modern-testimonial">
+                  <div class="testimonial-header">
+                      <div class="testimonial-rating">
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                      </div>
+                      <div class="quote-mark">
+                          <i class="fas fa-quote-right"></i>
+                      </div>
+                  </div>
+                  <p class="testimonial-text">
+                      "Tuve una emergencia con la batería de mi auto, y ellos me ayudaron en minutos. 
+                      Muy profesionales y amables."
+                  </p>
+                  <div class="testimonial-author">
+                      <img src="/logo.png" alt="TWINS TOWING LLC" class="author-avatar">
+                      <div class="author-info">
+                          <h4 class="author-name">Juan R.</h4>
+                          <span class="author-role">Cliente Satisfecho</span>
+                      </div>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="contacto">
+      <div class="footer-marquee">
+          <div class="marquee-container">
+              <div class="marquee-content">
+                  <span class="marquee-text">¡Hacemos el trabajo pesado por ti!</span>
+                  <span class="marquee-separator">•</span>
+                  <span class="marquee-text">Solicita nuestra ayuda ahora mismo</span>
+                  <span class="marquee-separator">•</span>
+              </div>
+          </div>
+      </div>
+      
+      <div class="footer-content">
+          <div class="container">
+              <div class="footer-grid">
+                  <div class="footer-about">
+                      <img src="/logo.png" alt="TWINS TOWING LLC" class="footer-logo">
+                      <p class="footer-description">
+                          ¡Llámanos Ahora! - ¡Servicio de Grúa 24/7 a tu disposición! 
+                          No esperes más, estamos listos para ayudarte.
+                      </p>
+                      <div class="footer-social">
+                          <a href="https://www.facebook.com/profile.php?id=61555395073129" target="_blank" class="social-link">
+                              <i class="fab fa-facebook-f"></i>
+                          </a>
+                          <a href="https://www.instagram.com/twins_towing_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="social-link">
+                              <i class="fab fa-instagram"></i>
+                          </a>
+                          <a href="https://www.tiktok.com/@twinstowing?_t=ZM-8y8sfrfNwvA&_r=1" target="_blank" class="social-link">
+                              <i class="fab fa-tiktok"></i>
+                          </a>
+                      </div>
+                  </div>
+                  
+                  <div class="footer-services">
+                      <h3 class="footer-title">Servicios</h3>
+                      <ul class="footer-links">
+                          <li><a href="servicio_grua.html">Servicio de Grúa</a></li>
+                        <li><a href="remolque.html">Remolque de Autos</a></li>
+                        <li><a href="servicio_carretera.html">Servicio de Carretera</a></li>
+                        <li><a href="cambios_neumatico.html">Cambio de Neumáticos</a></li>
+                        <li><a href="servicio_bateria.html">Servicios de Baterías</a></li>
+                        <li><a href="autos_chatarra.html">Autos Chatarras</a></li>
+                        <li><a href="dinero_chatarra.html">Dinero por Autos Chatarras</a></li>
+                      </ul>
+                  </div>
+                  
+                  <div class="footer-contact">
+                      <h3 class="footer-title">Detalles de contactos</h3>
+                      <div class="contact-info">
+                          <div class="contact-item">
+                              <i class="fas fa-clock"></i>
+                              <span>Disponibles 24-7</span>
+                          </div>
+                          <div class="contact-item">
+                              <i class="fas fa-phone"></i>
+                              <a href="tel:+19522564052">+1 952-256-4052</a>
+                          </div>
+                          <div class="contact-item">
+                              <i class="fas fa-envelope"></i>
+                              <a href="mailto:Twinstowing2023@gmail.com">Twinstowing2023@gmail.com</a>
+                          </div>
+                          <div class="contact-item">
+                              <i class="fas fa-map-marker-alt"></i>
+                              <span>Eagan, Minnesota</span>
+                          </div>
+                          <div class="contact-item">
+                              <i class="fas fa-wallet"></i>
+                              <span>PayPal, Zelle, Cash App, Tarjeta de crédito o débito, Efectivo</span>
+                          </div>
+                      </div>
+                  </div>
+                  
+                  <div class="footer-map">
+                      <iframe 
+                          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d180896.09000000002!2d-93.2982646!3d44.9537029!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x87f62c1d0d0d0d0d%3A0x0d0d0d0d0d0d0d0d!2sEagan%2C%20MN%2C%20USA!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus"
+                          width="100%" 
+                          height="250" 
+                          style="border:0;" 
+                          allowfullscreen="" 
+                          loading="lazy">
+                      </iframe>
+                  </div>
+              </div>
+          </div>
+      </div>
+      
+      <div class="footer-bottom">
+          <div class="container">
+              <div class="footer-bottom-content">
+                  <p>&copy; 2025 TWINS TOWING LLC. Todos los derechos reservados.</p>
+                  <div class="footer-bottom-links">
+                      <a href="https://socialwebdigitalsolution.com/">Privacidad</a>
+                      <a href="https://socialwebdigitalsolution.com/">Términos</a>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </footer>
+
+  <!-- Floating Action Buttons -->
+  <div class="floating-actions">
+      <a href="https://wa.me/19522564052" class="floating-btn whatsapp" target="_blank">
+          <i class="fab fa-whatsapp"></i>
+          <span class="floating-tooltip">WhatsApp</span>
+      </a>
+      <a href="tel:+19522564052" class="floating-btn phone" target="_blank">
+          <i class="fas fa-phone"></i>
+          <span class="floating-tooltip">Llamar</span>
+      </a>
+      <a href="https://www.facebook.com/profile.php?id=61555395073129" class="floating-btn facebook" target="_blank">
+          <i class="fab fa-facebook-f"></i>
+          <span class="floating-tooltip">Facebook</span>
+      </a>
+      <a href="https://www.instagram.com/twins_towing_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="floating-btn instagram" target="_blank">
+          <i class="fab fa-instagram"></i>
+          <span class="floating-tooltip">Instagram</span>
+      </a>
+      <a href="https://www.tiktok.com/@twinstowing?_t=ZM-8y8sfrfNwvA&_r=1" class="floating-btn tiktok" target="_blank">
+          <i class="fab fa-tiktok"></i>
+          <span class="floating-tooltip">TikTok</span>
+      </a>
+  </div>
+
+  <!-- Scroll to Top -->
+  <button class="scroll-to-top" id="scrollToTop">
+      <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>

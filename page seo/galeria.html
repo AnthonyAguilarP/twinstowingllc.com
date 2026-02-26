@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TWINS TOWING LLC | Servicio de Grúa 24/7 en Eagan, Minnesota</title>
+    <link rel="icon" type="image/x-icon" href="logo.ico">
+    <meta name="description" content="Bienvenidos a TWINS TOWING LLC. Ofrecemos servicio de grúa, remolque y asistencia en carretera disponible las 24 horas en Eagan, Minnesota.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- GSAP Core and Plugins -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollSmoother.min.js"></script>
+  <!-- SimplexNoise Library -->
+  <script src="https://unpkg.com/simplex-noise@4.0.1/simplex-noise.min.js"></script>
+  <style>
+    :root { --primary-color: #FFD700; --secondary-color: #333; --text-color: #f0f0f0; --bg-color: #1a1a1a; --dark-overlay: rgba(0,0,0,0.7); --vh: 1vh; }
+    body { margin: 0; font-family: 'Inter', sans-serif; background-color: var(--bg-color); color: var(--text-color); overflow-x: hidden; }
+    /* Wrapper ahora scrolling nativo */
+    #wrapper { width: 100%; position: relative; overflow: visible; }
+    #content { position: relative; z-index: 1; min-height: 200vh; padding: 20px; box-sizing: border-box; display: flex; justify-content: center; align-items: flex-start; flex-direction: column; width: 100%; }
+    .gallery-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px,1fr)); gap: 25px; max-width: 1200px; width: 100%; padding: 20px; box-sizing: border-box; position: relative; z-index: 10; margin: 0 auto; }
+    .gallery-item { position: relative; overflow: hidden; border-radius: 12px; box-shadow: 0 8px 16px rgba(0,0,0,0.4); cursor: pointer; transition: transform .3s ease-out, box-shadow .3s ease-out; aspect-ratio:3/2; }
+    .gallery-item:hover { transform: translateY(-8px); box-shadow:0 12px 24px rgba(0,0,0,0.6); }
+    .gallery-item img { width:100%; height:100%; object-fit:cover; display:block; transition: transform .4s ease-out; }
+    .gallery-item:hover img { transform: scale(1.08); }
+    .overlay { position:absolute; top:0; left:0; width:100%; height:100%; background:var(--dark-overlay); display:flex; flex-direction:column; justify-content:center; align-items:center; color:white; opacity:0; transition:opacity .4s ease-out; text-align:center; padding:15px; box-sizing:border-box; }
+    .gallery-item:hover .overlay { opacity:1; }
+    .overlay h3 { margin:0 0 10px; font-family:'Poppins',sans-serif; font-weight:700; font-size:1.5rem; color:var(--primary-color); text-shadow:0 2px 4px rgba(0,0,0,0.5); }
+    .overlay p { margin:0; font-size:.9rem; line-height:1.4; color:rgba(255,255,255,.8); }
+    .lightbox { position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,.95); display:flex; justify-content:center; align-items:center; z-index:1000; opacity:0; visibility:hidden; transition:opacity .3s ease-in-out, visibility .3s ease-in-out; }
+    .lightbox.active { opacity:1; visibility:visible; }
+    .lightbox-img { max-width:90%; max-height:90vh; object-fit:contain; border-radius:8px; box-shadow:0 10px 30px rgba(0,0,0,0.7); }
+    .close-btn { position:absolute; top:25px; right:30px; font-size:3.5rem; color:white; background:none; border:none; cursor:pointer; transition:transform .2s ease-in-out,color .2s ease-in-out; }
+    .close-btn:hover { transform:rotate(90deg); color:var(--primary-color); }
+    .circle-container { position:absolute; top:0; left:0; width:100%; height:100%; overflow:hidden; pointer-events:none; z-index:0; }
+    @media(max-width:768px) {
+      #wrapper { position:relative; overflow:visible; }
+      .gallery-container { grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:15px; }
+      .overlay h3 { font-size:1.2rem; }
+      .overlay p { font-size:.8rem; }
+      .close-btn { font-size:2.5rem; top:15px; right:15px; }
+      #content { padding:10px; }
+    }
+    @media(max-width:480px) { .gallery-container { grid-template-columns:1fr; padding:10px; } }
+  </style>
+</head>
+<body>
+  <div id="wrapper">
+    <div id="content">
+      <div class="circle-container"></div>
+      <main class="gallery-container">
+              <div class="gallery-item" data-speed="1.05">
+                  <img src="/1.jpg" alt="Servicio">
+                  <div class="overlay">
+                      <h3>TWINS TOWING LLC</h3>
+                      <p>Servicio de Grúa 24/7 en Eagan, Minnesota.</p>
+                  </div>
+              </div>
+              <div class="gallery-item" data-speed="1.05">
+                  <img src="/2.jpg" alt="Servicio">
+                  <div class="overlay">
+                      <h3>TWINS TOWING LLC</h3>
+                      <p>Servicio de Grúa 24/7 en Eagan, Minnesota.</p>
+                  </div>
+              </div>
+              <div class="gallery-item" data-speed="1.05">
+                  <img src="/3.jpg" alt="Servicio">
+                  <div class="overlay">
+                      <h3>TWINS TOWING LLC</h3>
+                      <p>Servicio de Grúa 24/7 en Eagan, Minnesota.</p>
+                  </div>
+              </div>
+              <div class="gallery-item" data-speed="1.05">
+                  <img src="/4.jpg" alt="Servicio">
+                  <div class="overlay">
+                      <h3>TWINS TOWING LLC</h3>
+                      <p>Servicio de Grúa 24/7 en Eagan, Minnesota.</p>
+                  </div>
+              </div>
+              <div class="gallery-item" data-speed="1.05">
+                  <img src="/5.jpg" alt="Servicio">
+                  <div class="overlay">
+                      <h3>TWINS TOWING LLC</h3>
+                      <p>Servicio de Grúa 24/7 en Eagan, Minnesota.</p>
+                  </div>
+              </div>
+              <div class="gallery-item" data-speed="1.05">
+                  <img src="/6.jpg" alt="Servicio">
+                  <div class="overlay">
+                      <h3>TWINS TOWING LLC</h3>
+                      <p>Servicio de Grúa 24/7 en Eagan, Minnesota.</p>
+                  </div>
+              </div>
+              <div class="gallery-item" data-speed="1.05">
+                  <img src="/7.jpg" alt="Servicio">
+                  <div class="overlay">
+                      <h3>TWINS TOWING LLC</h3>
+                      <p>Servicio de Grúa 24/7 en Eagan, Minnesota.</p>
+                  </div>
+              </div>
+              <div class="gallery-item" data-speed="1.05">
+                  <img src="/8.jpg" alt="Servicio">
+                  <div class="overlay">
+                      <h3>TWINS TOWING LLC</h3>
+                      <p>Servicio de Grúa 24/7 en Eagan, Minnesota.</p>
+                  </div>
+              </div>
+              <div class="gallery-item" data-speed="1.05">
+                  <img src="/9.jpg" alt="Servicio">
+                  <div class="overlay">
+                      <h3>TWINS TOWING LLC</h3>
+                      <p>Servicio de Grúa 24/7 en Eagan, Minnesota.</p>
+                  </div>
+              </div>
+              <div class="gallery-item" data-speed="1.05">
+                  <img src="/10.jpg" alt="Servicio">
+                  <div class="overlay">
+                      <h3>TWINS TOWING LLC</h3>
+                      <p>Servicio de Grúa 24/7 en Eagan, Minnesota.</p>
+                  </div>
+              </div>
+              <div class="gallery-item" data-speed="1.05">
+                  <img src="/11.jpg" alt="Servicio">
+                  <div class="overlay">
+                      <h3>TWINS TOWING LLC</h3>
+                      <p>Servicio de Grúa 24/7 en Eagan, Minnesota.</p>
+                  </div>
+              </div>
+              <div class="gallery-item" data-speed="1.05">
+                  <img src="/12.jpg" alt="Servicio">
+                  <div class="overlay">
+                      <h3>TWINS TOWING LLC</h3>
+                      <p>Servicio de Grúa 24/7 en Eagan, Minnesota.</p>
+                  </div>
+              </div>
+              <div class="gallery-item" data-speed="1.05">
+                  <img src="/13.jpg" alt="Servicio">
+                  <div class="overlay">
+                      <h3>TWINS TOWING LLC</h3>
+                      <p>Servicio de Grúa 24/7 en Eagan, Minnesota.</p>
+                  </div>
+              </div>
+              <div class="gallery-item" data-speed="1.05">
+                  <img src="/14.jpg" alt="Servicio">
+                  <div class="overlay">
+                      <h3>TWINS TOWING LLC</h3>
+                      <p>Servicio de Grúa 24/7 en Eagan, Minnesota.</p>
+                  </div>
+              </div>
+              <div class="gallery-item" data-speed="1.05">
+                  <img src="/15.jpg" alt="Servicio">
+                  <div class="overlay">
+                      <h3>TWINS TOWING LLC</h3>
+                      <p>Servicio de Grúa 24/7 en Eagan, Minnesota.</p>
+                  </div>
+              </div>
+              <div class="gallery-item" data-speed="1.05">
+                  <img src="/16.jpg" alt="Servicio">
+                  <div class="overlay">
+                      <h3>TWINS TOWING LLC</h3>
+                      <p>Servicio de Grúa 24/7 en Eagan, Minnesota.</p>
+                  </div>
+              </div>
+              <div class="gallery-item" data-speed="1.05">
+                  <img src="/17.jpg" alt="Servicio">
+                  <div class="overlay">
+                      <h3>TWINS TOWING LLC</h3>
+                      <p>Servicio de Grúa 24/7 en Eagan, Minnesota.</p>
+                  </div>
+              </div>
+              <div class="gallery-item" data-speed="1.05">
+                  <img src="/18.jpg" alt="Servicio">
+                  <div class="overlay">
+                      <h3>TWINS TOWING LLC</h3>
+                      <p>Servicio de Grúa 24/7 en Eagan, Minnesota.</p>
+                  </div>
+              </div>
+              <div class="gallery-item" data-speed="1.05">
+                  <img src="/19.jpg" alt="Servicio">
+                  <div class="overlay">
+                      <h3>TWINS TOWING LLC</h3>
+                      <p>Servicio de Grúa 24/7 en Eagan, Minnesota.</p>
+                  </div>
+              </div>
+              <div class="gallery-item" data-speed="1.05">
+                  <img src="/20.jpg" alt="Servicio">
+                  <div class="overlay">
+                      <h3>TWINS TOWING LLC</h3>
+                      <p>Servicio de Grúa 24/7 en Eagan, Minnesota.</p>
+                  </div>
+              </div>
+              <div class="gallery-item" data-speed="1.05">
+                  <img src="/21.jpg" alt="Servicio">
+                  <div class="overlay">
+                      <h3>TWINS TOWING LLC</h3>
+                      <p>Servicio de Grúa 24/7 en Eagan, Minnesota.</p>
+                  </div>
+              </div>
+              <div class="gallery-item" data-speed="1.05">
+                  <img src="/22.jpg" alt="Servicio">
+                  <div class="overlay">
+                      <h3>TWINS TOWING LLC</h3>
+                      <p>Servicio de Grúa 24/7 en Eagan, Minnesota.</p>
+                  </div>
+              </div>
+              <div class="gallery-item" data-speed="1.05">
+                  <img src="/23.jpg" alt="Servicio">
+                  <div class="overlay">
+                      <h3>TWINS TOWING LLC</h3>
+                      <p>Servicio de Grúa 24/7 en Eagan, Minnesota.</p>
+                  </div>
+              </div>
+          </main>
+    </div>
+  </div>
+  <div class="lightbox">
+    <button class="close-btn" aria-label="Cerrar Lightbox">&times;</button>
+    <img src="/placeholder.svg" alt="Imagen en Lightbox" class="lightbox-img">
+  </div>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const galleryItems = document.querySelectorAll('.gallery-item');
+      const lightbox = document.querySelector('.lightbox');
+      const lightboxImg = document.querySelector('.lightbox-img');
+      const closeBtn = document.querySelector('.close-btn');
+      const circleContainer = document.querySelector('.circle-container');
+
+      const setVhProperty = () => {
+        document.documentElement.style.setProperty('--vh', `${window.innerHeight * 0.01}px`);
+      };
+      setVhProperty();
+      window.addEventListener('resize', setVhProperty);
+
+      gsap.registerPlugin(ScrollTrigger, ScrollSmoother);
+
+      const simplex = new SimplexNoise();
+      const createCircles = num => {
+        circleContainer.innerHTML = '';
+        for (let i=0; i<num; i++) {
+          const div = document.createElement('div');
+          div.classList.add('circle');
+          circleContainer.appendChild(div);
+        }
+      };
+
+      let mm = gsap.matchMedia();
+      mm.add("(min-width:769px)", () => {
+        const smoother = ScrollSmoother.create({ wrapper: "#wrapper", content: "#content", smooth:1.5, effects:true });
+        gsap.from(galleryItems, { opacity:0, y:50, stagger:0.1, duration:0.8, ease:"power3.out", delay:0.5, onComplete: () => smoother.refresh() });
+        createCircles(3000);
+        return () => { smoother.kill(); ScrollTrigger.getAll().forEach(t=>t.kill()); };
+      });
+
+      mm.add("(max-width:768px)", () => {
+        gsap.from(galleryItems, { opacity:0, y:50, stagger:0.1, duration:0.8, ease:"power3.out", delay:0.5 });
+        createCircles(1000);
+        return () => { ScrollTrigger.getAll().forEach(t=>t.kill()); };
+      });
+
+      galleryItems.forEach(item => item.addEventListener('click', () => {
+        lightboxImg.src = item.querySelector('img').src;
+        lightbox.classList.add('active');
+        gsap.fromTo(lightboxImg, { scale:0.8, opacity:0 }, { scale:1, opacity:1, duration:0.4, ease:"back.out(1.7)" });
+      }));
+      const closeLightbox = () => gsap.to(lightboxImg, { scale:0.8, opacity:0, duration:0.3, ease:"power2.in", onComplete: () => lightbox.classList.remove('active') });
+      closeBtn.addEventListener('click', closeLightbox);
+      lightbox.addEventListener('click', e => { if(e.target===lightbox) closeLightbox(); });
+      document.addEventListener('keydown', e => { if(e.key==='Escape'&&lightbox.classList.contains('active')) closeLightbox(); });
+    });
+  </script>
+</body>
+</html>

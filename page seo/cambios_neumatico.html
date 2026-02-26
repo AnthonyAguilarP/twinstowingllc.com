@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servicio de Cambio de Neumáticos 24/7 | TWINS TOWING LLC</title>
+  <link rel="icon" type="image/x-icon" href="/logo.ico">
+  <meta name="description" content="Cambio de neumáticos rápido y seguro en carretera. Asistencia profesional para pinchazos y averías de ruedas en Eagan, Minnesota.">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/otro.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/TextPlugin.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/MorphSVGPlugin.min.js"></script>
+</head>
+<body>
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+      <div class="preloader-inner">
+          <div class="loader-container">
+              <div class="loader"></div>
+              <div class="loader-text">
+                  <span class="loader-letter">T</span>
+                  <span class="loader-letter">W</span>
+                  <span class="loader-letter">I</span>
+                  <span class="loader-letter">N</span>
+                  <span class="loader-letter">S</span>
+              </div>
+          </div>
+          <p class="preloader-subtitle">TOWING LLC</p>
+      </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+      <div class="mobile-menu-header">
+          <img src="/logo.png" alt="TWINS TOWING LLC" class="mobile-logo">
+          <button class="mobile-menu-close" id="mobileMenuClose" aria-label="Close mobile menu">
+              <i class="fas fa-times"></i>
+          </button>
+      </div>
+      <nav class="mobile-nav">
+          <ul>
+              <li><a href="#inicio">Inicio</a></li>
+              <li><a href="#servicios">Servicios</a></li>
+              <li class="has-submenu">
+                  <a href="#servicios">Más Servicios <i class="fas fa-chevron-down"></i></a>
+                  <ul class="submenu">
+                      <li><a href="servicio_grua.html">Servicio de Grúa</a></li>
+                          <li><a href="remolque.html">Remolque de Autos</a></li>
+                          <li><a href="servicio_carretera.html">Servicio de Carretera</a></li>
+                          <li><a href="cambios_neumatico.html">Cambio de Neumáticos</a></li>
+                          <li><a href="servicio_bateria.html">Servicios de Baterías</a></li>
+                          <li><a href="autos_chatarra.html">Autos Chatarras</a></li>
+                          <li><a href="dinero_chatarra.html">Dinero por Autos Chatarras</a></li>
+                  </ul>
+              </li>
+              <li><a href="#proceso">Proceso</a></li>
+              <li><a href="#galeria">Galería</a></li>
+              <li><a href="#contacto">Contacto</a></li>
+          </ul>
+      </nav>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+      <div class="header-top">
+          <div class="container">
+              <div class="header-top-content">
+                  <div class="contact-info">
+                      <span class="contact-item-header">
+                          <i class="fas fa-map-marker-alt"></i> 
+                          Eagan, Minnesota
+                      </span>
+                      <span class="contact-item-header">
+                          <i class="fas fa-envelope"></i> 
+                          Twinstowing2023@gmail.com
+                      </span>
+                      <span class="contact-item-header">
+                          <i class="fas fa-phone"></i> 
+                          +1 952-256-4052
+                      </span>
+                  </div>
+                  <div class="social-links">
+                      <a href="https://www.facebook.com/profile.php?id=61555395073129" target="_blank" class="social-link">
+                          <i class="fab fa-facebook-f"></i>
+                      </a>
+                      <a href="https://www.instagram.com/twins_towing_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="social-link">
+                          <i class="fab fa-instagram"></i>
+                      </a>
+                  </div>
+              </div>
+          </div>
+      </div>
+      
+      <div class="header-main">
+          <div class="container">
+              <div class="header-content">
+                  <div class="logo">
+                      <img src="/logo.png" alt="TWINS TOWING LLC" class="desktop-logo">
+                  </div>
+                  
+                  <nav class="main-nav">
+                      <ul>
+                          <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                          <li><a href="#servicios" class="nav-link">Servicios</a></li>
+                          <li class="has-submenu">
+                              <a href="#servicios" class="nav-link">
+                                  Más Servicios <i class="fas fa-chevron-down"></i>
+                              </a>
+                              <ul class="submenu">
+                                  <li><a href="servicio_grua.html">Servicio de Grúa</a></li>
+                                  <li><a href="remolque.html">Remolque de Autos</a></li>
+                                  <li><a href="servicio_carretera.html">Servicio de Carretera</a></li>
+                                  <li><a href="cambios_neumatico.html">Cambio de Neumáticos</a></li>
+                                  <li><a href="servicio_bateria.html">Servicios de Baterías</a></li>
+                                  <li><a href="autos_chatarra.html">Autos Chatarras</a></li>
+                                  <li><a href="dinero_chatarra.html">Dinero por Autos Chatarras</a></li>
+                              </ul>
+                          </li>
+                          <li><a href="#proceso" class="nav-link">Proceso</a></li>
+                          <li><a href="#galeria" class="nav-link">Galería</a></li>
+                          <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                      </ul>
+                  </nav>
+                  
+                  <div class="header-actions">
+                      <a href="tel:+19522564052" class="btn btn-accent">
+                          <span>Estimados Gratis</span>
+                          <i class="fas fa-arrow-right"></i>
+                      </a>
+                      <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle mobile menu">
+                          <span></span>
+                          <span></span>
+                          <span></span>
+                      </button>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="inicio">
+      <div class="hero-background">
+          <div class="hero-particles"></div>
+          <div class="hero-gradient"></div>
+          <div class="animated-shapes">
+              <div class="shape shape-1"></div>
+              <div class="shape shape-2"></div>
+              <div class="shape shape-3"></div>
+          </div>
+      </div>
+      
+      <div class="hero-slider">
+          <div class="hero-slide active" data-bg="/hero.png">
+              <div class="container">
+                  <div class="hero-content">
+                      <div class="hero-badge">
+                          <i class="fas fa-shield-alt"></i>
+                          <span>Servicio Profesional 24/7</span>
+                      </div>
+                      <h1 class="hero-title">
+                          <span class="title-line">Cambio de</span>
+                          <span class="title-line highlight">Neumáticos Rápido</span>
+                      </h1>
+                      <p class="hero-text">
+                          Soluciones rápidas para neumáticos pinchados o dañados.
+                          Te ayudamos a volver a la carretera de forma segura en Eagan, Minnesota.
+                      </p>
+                      <div class="hero-actions">
+                          <a href="tel:+19522564052" class="btn btn-primary hero-btn">
+                              <span>Llamar Ahora</span>
+                              <i class="fas fa-phone"></i>
+                          </a>
+                          <div class="hero-contact">
+                              <a href="tel:+19522564052" class="contact-btn pulse">
+                                  <i class="fas fa-phone"></i>
+                              </a>
+                              <div class="contact-info-hero">
+                                  <span class="contact-label">¡Llámanos ahora!</span>
+                                  <span class="contact-number">+1 952-256-4052</span>
+                              </div>
+                          </div>
+                      </div>
+                      <div class="hero-stats">
+                          <div class="stat-item-hero">
+                              <span class="stat-number-hero counter-hero" data-target="10">10</span>
+                              <span class="stat-plus">+</span>
+                              <span class="stat-label-hero">Años de experiencia</span>
+                          </div>
+                          <div class="stat-item-hero">
+                              <span class="stat-number-hero">24/7</span>
+                              <span class="stat-label-hero">Disponible</span>
+                          </div>
+                          <div class="stat-item-hero">
+                              <span class="stat-number-hero counter-hero" data-target="100">100</span>
+                              <span class="stat-percent">%</span>
+                              <span class="stat-label-hero">Confiable</span>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+          </div>
+      </div>
+      
+      <div class="hero-controls">
+          <!-- Only show controls if there's more than one slide -->
+          <!-- <button class="hero-nav-btn hero-prev" id="heroPrev">
+              <i class="fas fa-chevron-left"></i>
+          </button>
+          <div class="hero-indicators">
+              <span class="indicator active" data-slide="0"></span>
+              <span class="indicator" data-slide="1"></span>
+          </div>
+          <button class="hero-nav-btn hero-next" id="heroNext">
+              <i class="fas fa-chevron-right"></i>
+          </button> -->
+      </div>
+      
+      <div class="scroll-indicator">
+          <div class="scroll-text">Desliza para explorar</div>
+          <div class="scroll-arrow">
+              <i class="fas fa-chevron-down"></i>
+          </div>
+      </div>
+  </section>
+
+  <!-- Marquee Section -->
+  <section class="marquee-section">
+      <div class="marquee-container">
+          <div class="marquee-content">
+              <span class="marquee-text">¿Necesitas remolque o asistencia en carretera?</span>
+              <span class="marquee-separator">•</span>
+              <span class="marquee-text">¡Contáctanos ahora y recibe atención rápida y profesional!</span>
+              <span class="marquee-separator">•</span>
+              <span class="marquee-text">Servicio 24/7 disponible</span>
+              <span class="marquee-separator">•</span>
+          </div>
+      </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services section-padding" id="servicios">
+      <div class="container">
+          <div class="section-header text-center">
+              <span class="section-subtitle fade-in">Nuestros Servicios</span>
+              <h2 class="section-title">
+                  Nuestros Servicios de <span class="highlight">Neumáticos</span>
+              </h2>
+          </div>
+          
+          <div class="services-container">
+              <div class="services-slider">
+                  <div class="service-track">
+                      <div class="service-card modern-card">
+                          <div class="service-image">
+                              <img src="/11.jpg" alt="Cambio de Neumático">
+                              <div class="service-overlay">
+                                  <div class="service-icon">
+                                      <i class="fas fa-tire"></i>
+                                  </div>
+                              </div>
+                          </div>
+                          <div class="service-content">
+                              <h3 class="service-title">Cambio de Neumático</h3>
+                              <p class="service-description">
+                                  Reemplazo rápido y seguro de tu neumático pinchado por el de repuesto en el lugar.
+                              </p>
+                          </div>
+                      </div>
+
+                      <div class="service-card modern-card">
+                          <div class="service-image">
+                              <img src="/12.jpg" alt="Reparación de Pinchazos">
+                              <div class="service-overlay">
+                                  <div class="service-icon">
+                                      <i class="fas fa-screwdriver"></i>
+                                  </div>
+                              </div>
+                          </div>
+                          <div class="service-content">
+                              <h3 class="service-title">Reparación de Pinchazos</h3>
+                              <p class="service-description">
+                                  Reparación menor de pinchazos en el lugar, si es posible, para que puedas seguir tu camino.
+                              </p>
+                          </div>
+                      </div>
+
+                      <div class="service-card modern-card">
+                          <div class="service-image">
+                              <img src="/13.jpg" alt="Inflado de Neumáticos">
+                              <div class="service-overlay">
+                                  <div class="service-icon">
+                                      <i class="fas fa-compress"></i>
+                                  </div>
+                              </div>
+                          </div>
+                          <div class="service-content">
+                              <h3 class="service-title">Inflado de Neumáticos</h3>
+                              <p class="service-description">
+                                  Inflado de neumáticos con baja presión para asegurar una conducción segura hasta el taller más cercano.
+                              </p>
+                          </div>
+                      </div>
+
+                      <div class="service-card modern-card">
+                          <div class="service-image">
+                              <img src="/3.jpg" alt="Asesoramiento de Neumáticos">
+                              <div class="service-overlay">
+                                  <div class="service-icon">
+                                      <i class="fas fa-info-circle"></i>
+                                  </div>
+                              </div>
+                          </div>
+                          <div class="service-content">
+                              <h3 class="service-title">Asesoramiento de Neumáticos</h3>
+                              <p class="service-description">
+                                  Consejos profesionales sobre el mantenimiento, la presión adecuada y el cuidado de tus neumáticos.
+                              </p>
+                          </div>
+                      </div>
+
+                      <div class="service-card modern-card">
+                          <div class="service-image">
+                              <img src="/5.jpg" alt="Remolque por Neumático">
+                              <div class="service-overlay">
+                                  <div class="service-icon">
+                                      <i class="fas fa-truck-pickup"></i>
+                                  </div>
+                              </div>
+                          </div>
+                          <div class="service-content">
+                              <h3 class="service-title">Remolque por Neumático</h3>
+                              <p class="service-description">
+                                  Si el neumático no se puede reparar o cambiar en el lugar, remolcamos tu vehículo a un taller.
+                              </p>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+          </div>
+      </section>
+
+  <!-- Process Section -->
+  <section class="process section-padding" id="proceso">
+      <div class="container">
+          <div class="section-header text-center">
+              <span class="section-subtitle fade-in">Nuestro Proceso</span>
+              <h2 class="section-title">
+                  ¿Cómo <span class="highlight">Trabajamos</span>?
+              </h2>
+          </div>
+
+          <div class="process-steps">
+              <div class="process-step">
+                  <div class="step-number">1</div>
+                  <h3 class="step-title">Llamada de Emergencia</h3>
+                  <p class="step-description">
+                      Recibimos tu llamada las 24 horas. Nuestro equipo está siempre listo
+                      para responder a tu emergencia de manera inmediata.
+                  </p>
+              </div>
+
+              <div class="process-step">
+                  <div class="step-number">2</div>
+                  <h3 class="step-title">Evaluación y Despacho</h3>
+                  <p class="step-description">
+                      Evaluamos tu situación y despachamos la unidad más cercana con el
+                      equipo adecuado para tu tipo de asistencia.
+                  </p>
+              </div>
+
+              <div class="process-step">
+                  <div class="step-number">3</div>
+                  <h3 class="step-title">Llegada al Lugar</h3>
+                  <p class="step-description">
+                      Nuestro operador llega al lugar del incidente, evalúa la situación
+                      y prepara el equipo necesario para la asistencia.
+                  </p>
+              </div>
+
+              <div class="process-step">
+                  <div class="step-number">4</div>
+                  <h3 class="step-title">Asistencia Profesional</h3>
+                  <p class="step-description">
+                      Realizamos la asistencia de manera segura y profesional,
+                      ayudándote a resolver tu problema en la carretera.
+                  </p>
+              </div>
+          </div>
+      </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="gallery section-padding" id="galeria">
+      <div class="container">
+          <div class="section-header text-center">
+              <span class="section-subtitle fade-in">Galería</span>
+              <h2 class="section-title">
+                  Nuestro <span class="highlight">Trabajo</span> en Acción
+              </h2>
+          </div>
+
+          <div class="gallery-grid">
+              <div class="gallery-item">
+                  <img src="/13.jpg" alt="Grúa en acción 1">
+                  <div class="gallery-overlay">
+                      <i class="fas fa-search-plus gallery-icon"></i>
+                  </div>
+              </div>
+
+              <div class="gallery-item">
+                  <img src="/12.jpg" alt="Grúa en acción 2">
+                  <div class="gallery-overlay">
+                      <i class="fas fa-search-plus gallery-icon"></i>
+                  </div>
+              </div>
+
+              <div class="gallery-item">
+                  <img src="/11.jpg" alt="Grúa en acción 3">
+                  <div class="gallery-overlay">
+                      <i class="fas fa-search-plus gallery-icon"></i>
+                  </div>
+              </div>
+
+              <div class="gallery-item">
+                  <img src="10.jpg" alt="Grúa en acción 4">
+                  <div class="gallery-overlay">
+                      <i class="fas fa-search-plus gallery-icon"></i>
+                  </div>
+              </div>
+
+              <div class="gallery-item">
+                  <img src="/9.jpg" alt="Grúa en acción 5">
+                  <div class="gallery-overlay">
+                      <i class="fas fa-search-plus gallery-icon"></i>
+                  </div>
+              </div>
+
+              <div class="gallery-item">
+                  <img src="/8.jpg" alt="Grúa en acción 6">
+                  <div class="gallery-overlay">
+                      <i class="fas fa-search-plus gallery-icon"></i>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta section-padding">
+      <div class="cta-background">
+          <div class="cta-overlay"></div>
+          <div class="cta-particles"></div>
+      </div>
+      <div class="container">
+          <div class="cta-content">
+              <div class="cta-contact">
+                  <a href="tel:+19522564052" class="cta-phone pulse">
+                      <i class="fas fa-phone"></i>
+                  </a>
+                  <div class="cta-info">
+                      <span class="cta-label">¡LLAMANOS!</span>
+                      <a href="tel:+19522564052" class="cta-number">+1 952-256-4052</a>
+                  </div>
+              </div>
+              <div class="cta-text">
+                  <h2 class="cta-title">
+                      ¡Necesitas un Cambio de Neumático <span class="highlight">Rápido</span>!
+                  </h2>
+                  <p class="cta-subtitle">No dejes que un pinchazo arruine tu día, te ayudamos al instante.</p>
+              </div>
+          </div>
+      </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="contacto">
+      <div class="footer-marquee">
+          <div class="marquee-container">
+              <div class="marquee-content">
+                  <span class="marquee-text">¡Hacemos el trabajo pesado por ti!</span>
+                  <span class="marquee-separator">•</span>
+                  <span class="marquee-text">Solicita nuestra ayuda ahora mismo</span>
+                  <span class="marquee-separator">•</span>
+              </div>
+          </div>
+      </div>
+      
+      <div class="footer-content">
+          <div class="container">
+              <div class="footer-grid">
+                  <div class="footer-about">
+                      <img src="/logo.png" alt="TWINS TOWING LLC" class="footer-logo">
+                      <p class="footer-description">
+                          ¡Llámanos Ahora! - ¡Servicio de Grúa 24/7 a tu disposición! 
+                          No esperes más, estamos listos para ayudarte.
+                      </p>
+                      <div class="footer-social">
+                          <a href="https://www.facebook.com/profile.php?id=61555395073129" target="_blank" class="social-link">
+                              <i class="fab fa-facebook-f"></i>
+                          </a>
+                          <a href="https://www.instagram.com/twins_towing_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="social-link">
+                              <i class="fab fa-instagram"></i>
+                          </a>
+                      </div>
+                  </div>
+                  
+                  <div class="footer-services">
+                      <h3 class="footer-title">Servicios</h3>
+                      <ul class="footer-links">
+                          <li><a href="servicio_grua.html">Servicio de Grúa</a></li>
+                          <li><a href="remolque.html">Remolque de Autos</a></li>
+                          <li><a href="servicio_carretera.html">Servicio de Carretera</a></li>
+                          <li><a href="cambios_neumatico.html">Cambio de Neumáticos</a></li>
+                          <li><a href="servicio_bateria.html">Servicios de Baterías</a></li>
+                          <li><a href="autos_chatarra.html">Autos Chatarras</a></li>
+                          <li><a href="dinero_chatarra.html">Dinero por Autos Chatarras</a></li>
+                      </ul>
+                  </div>
+                  
+                  <div class="footer-contact">
+                      <h3 class="footer-title">Detalles de contactos</h3>
+                      <div class="contact-info">
+                          <div class="contact-item">
+                              <i class="fas fa-clock"></i>
+                              <span>Disponibles 24-7</span>
+                          </div>
+                          <div class="contact-item">
+                              <i class="fas fa-phone"></i>
+                              <a href="tel:+19522564052">+1 952-256-4052</a>
+                          </div>
+                          <div class="contact-item">
+                              <i class="fas fa-envelope"></i>
+                              <a href="mailto:Twinstowing2023@gmail.com">Twinstowing2023@gmail.com</a>
+                          </div>
+                          <div class="contact-item">
+                              <i class="fas fa-map-marker-alt"></i>
+                              <span>Eagan, Minnesota</span>
+                          </div>
+                          <div class="contact-item">
+                              <i class="fas fa-wallet"></i>
+                              <span>PayPal, Zelle, Cash App, Tarjeta de crédito o débito, Efectivo</span>
+                          </div>
+                      </div>
+                  </div>
+                  
+                  <div class="footer-map">
+                      <iframe 
+                          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d180896.09000000002!2d-93.2982646!3d44.9537029!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x87f62c1d0d0d0d0d%3A0x0d0d0d0d0d0d0d0d!2sEagan%2C%20MN%2C%20USA!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus"
+                          width="100%" 
+                          height="250" 
+                          style="border:0;" 
+                          allowfullscreen="" 
+                          loading="lazy"
+                          title="Ubicación de TWINS TOWING LLC">
+                      </iframe>
+                  </div>
+              </div>
+          </div>
+      </div>
+      
+      <div class="footer-bottom">
+          <div class="container">
+              <div class="footer-bottom-content">
+                  <p>&copy; 2025 TWINS TOWING LLC. Todos los derechos reservados.</p>
+                  <div class="footer-bottom-links">
+                      <a href="https://socialwebdigitalsolution.com/">Privacidad</a>
+                      <a href="https://socialwebdigitalsolution.com/">Términos</a>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </footer>
+
+  <!-- Floating Action Buttons -->
+  <div class="floating-actions">
+      <a href="https://wa.me/19522564052" class="floating-btn whatsapp" target="_blank" aria-label="Chat on WhatsApp">
+          <i class="fab fa-whatsapp"></i>
+          <span class="floating-tooltip">WhatsApp</span>
+      </a>
+      <a href="tel:+19522564052" class="floating-btn phone" aria-label="Call us">
+          <i class="fas fa-phone"></i>
+          <span class="floating-tooltip">Llamar</span>
+      </a>
+      <a href="https://www.facebook.com/profile.php?id=61555395073129" class="floating-btn facebook" target="_blank" aria-label="Visit Facebook">
+          <i class="fab fa-facebook-f"></i>
+          <span class="floating-tooltip">Facebook</span>
+      </a>
+      <a href="https://www.instagram.com/twins_towing_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="floating-btn instagram" target="_blank">
+          <i class="fab fa-instagram"></i>
+          <span class="floating-tooltip">Instagram</span>
+      </a>
+  </div>
+
+  <!-- Scroll to Top -->
+  <button class="scroll-to-top" id="scrollToTop" aria-label="Scroll to top">
+      <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="/script.js"></script>
+  <script src="/otro.js"></script>
+</body>
+</html>
